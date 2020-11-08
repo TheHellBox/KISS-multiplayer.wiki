@@ -76,6 +76,7 @@ Default hooks include
 - Tick()
 - OnStdIn(string input)
 - OnVehicleRemoved(vehicle_id, client_id)
+- OnVehicleSpawned(vehicle_id, client_id)
 - OnVehicleReset(vehicle_id, client_id)
 - OnPlayerConnected(client_id)
 - OnPlayerDisconnected(client_id)
