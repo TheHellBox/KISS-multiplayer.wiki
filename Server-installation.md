@@ -10,9 +10,9 @@ Launch server binary
 Just click on a server .exe file
 
 ## Installing mods
-Create /mods/ folder, drag your mods into it.
-When the client will be joining your server, he'll download all of the mods stored in this folder
+Create a /mods/ folder in the same directory as the server software, and drag your mods into it.
+When the client joins your server, the mod will download all of the mods stored in this folder
 
 ## Configuration file
-Configuration file is names config.json and created after the first server launch.
-Please, don't set show_in_server_list to true if your ports are closed
+Configuration file is named config.json and created after the first server launch.
+Please, don't set `show_in_server_list` to true if your ports are closed
