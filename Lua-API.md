@@ -54,11 +54,16 @@ Vehicle itself has methods
 ## Connection
 Here's a list of methods an connection object has:
 - getID()
+- getIpAddr()
+- getSecret()
 - getCurrentVehicle()
 - getName()
 - sendChatMessage(string message)
 - kick(string reason)
 - sendLua(string lua_command)
+
+`getSecret`
+Returns player unique and secure identifier. WARNING: NEVER EXPOSE TO CLIENT SIDE!
 
 ## Hooks
 You can register a hook by running
@@ -205,3 +210,6 @@ end)
 
 ## Global functions
 - send_message_broadcast(string)
+- encode_json(table)
+- encode_json_pretty(table)
+- decode_json(string)
