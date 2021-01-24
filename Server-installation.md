@@ -2,8 +2,11 @@
 
 ## Basic installation:
 Download current release from https://github.com/TheHellBox/KISS-multiplayer/releases
+
 Unzip it and find server binary in /kissmp-server/
+
 Launch server binary
+
 ### Linux
 `./kissmp-server`
 ### Windows
